@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Amigo Pet</title>
+<link rel="shortcut icon" href="" type="image/x-icon">
+
+<!-- aq inicia o css -->
+<style>
+  :root {
+    --laranja: #f2913d;
+    --azul: #497ea8;
+    --fundo: #b97a3f;
+    --sec-fundo: #d9e3eb;
+    --card-bg: #f5f5f5;
+    --texto: #333;
+  }
+
+  html { box-sizing: border-box; scroll-behavior: smooth; }
+  *, *::before, *::after { box-sizing: inherit; }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+
+  main {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  }
+
+  header {
+    background-color: var(--laranja);
+    color: white;
+    padding: 18px 12px;
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 1.9rem;
+  }
+
+  nav { margin-top: 8px; }
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: 700;
+  }
+  nav a:hover { text-decoration: underline; }
+
+ 
+  .topo-banner {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    background-color: #fff;
+  }
+
+  section {
+    background-color: var(--sec-fundo);
+    padding: 22px;
+  }
+
+  h2 {
+    color: var(--azul);
+    margin: 0 0 8px 0;
+  }
+
+  p {
+    margin: 10px 0;
+    max-width: 920px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  table {
+    width: 80%;
+    margin: 18px auto;
+    border-spacing: 18px;
+  }
+
+  td {
+    background-color: var(--card-bg);
+    border: 2px solid var(--azul);
+    border-radius: 10px;
+    padding: 12px;
+    vertical-align: top;
+    text-align: left;
+  }
+
+  td img {
+    width: 100%;
+    max-width: 150px;
+    height: 150px;
+    border-radius: 8px;
+    display: block;
+    margin-bottom: 8px;
+    object-fit: cover;
+  }
+
+  a.botao {
+    display: inline-block;
+    background-color: var(--azul);
+    color: #fff;
+    padding: 9px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 8px;
+  }
+
+  a.botao:hover {
+    background-color: #366585;
+  }
+
+article {
+  background-color: #f2913d;
+  width: 1200px;
+  height: 660px;
+  margin: 40px auto; 
+  padding: 40px;
+  border-radius: 10px;
+  color: white;
+  text-align: center; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); 
+}
+
+  
+
+  article h3 {
+    color: white;
+  }
+
+  footer {
+    background-color: var(--sec-fundo);
+    padding: 12px;
+    color: var(--texto);
+    font-size: 0.9rem;
+  }
+
+  td {
+  background-color: #E89C5B;
+  border: 2px solid #497ea8;
+  border-radius: 10px;
+  padding: 10px;
+  vertical-align: top;
+  color: white; 
+}
+
+
+</style>
+</head>
+
+<body>
+
+<main>
+  <header>
+    <h1>Amigo Pet</h1>
+    <nav>
+      <a href="#">Nossos amigos</a>
+      <a href="#">Quem Somos</a>
+      <a href="#">Dicas Pet</a>
+      <a href="#" class="botao">Contato</a>
+    </nav>
+  </header>
+
+
+  <!-- imagem tp -->
+  <img class="topo-banner" src="imagens/Hero Actions.png" alt="Cão e Gato — Amigo Pet (banner)">
+
+  <section>
+    <h2>Adote seu novo melhor amigo</h2>
+    <p>Conheça nossos amigos em busca de um lar cheio de amor e carinho.</p>
+
+<!-- aq inicia a parte dos dogs p doação -->
+    <table>
+      <tr>
+        <td>
+          <img src="imagens/Imagethor.png" alt="Cachorro Thor">
+          <h4>Thor</h4>
+          <p>Um filhote brincalhão que adora correr e receber carinho!</p>
+          <a href="#" class="botao">Adotar</a>
+        </td>
+
+        <td>
+          <img src="imagens/Imagemluna.png" alt="Gato Luna">
+          <h4>Luna</h4>
+          <p>Uma gatinha carinhosa que adora um colo e longas sonecas.</p>
+          <a href="#" class="botao">Adotar</a>
+        </td>
+
+        <td>
+          <img src="imagens/imagetody.png" alt="Cachorro Toby">
+          <h4>Toby</h4>
+          <p>Um amigão fiel que está pronto para encontrar sua nova família.</p>
+          <a href="#" class="botao">Adotar</a>
+        </td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- aq começa a falar da ong -->
+  <article>
+    <h3>Sobre a Amigo Pet</h3>
+    <img src="imagens/sobreamgpet.png" height="200" width="200"    alt="imagem de cachorro fofa">
+    <p>A Amigo Pet é um projeto dedicado a conectar pessoas e animais em busca de amor e companhia. Trabalhamos com adoções responsáveis e acreditamos que cada bichinho merece um lar cheio de carinho.</p>
+    <p><a href="#" class="botao">Saiba mais sobre nós</a></p>
+  </article>
+
+  <footer>
+    © 2025 Amigo Pet | Desenvolvido  por Steffany Rodrigues
+  </footer>
+</main>
+
+</body>
+</html>
